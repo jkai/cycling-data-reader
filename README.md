@@ -111,10 +111,6 @@ Some devices sleep after inactivity. Start pedaling to wake them up.
 | `/api/disconnect` | POST | Disconnect |
 | `/api/forget` | POST | Clear saved device |
 
-## License
-
-MIT License - feel free to modify and use as needed.
-
 To log data to a file:
 ```bash
 python cycling_reader.py | tee cycling_log.txt
